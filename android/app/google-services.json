@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "642268490620",
+    "project_id": "ai-wds",
+    "storage_bucket": "ai-wds.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:642268490620:android:2dfbdd49a29d2b525192f9",
+        "android_client_info": {
+          "package_name": "com.example.ai_wds_ghana"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAaS6VG7aYVIqTEesFZu5My34gPv9BjIbc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

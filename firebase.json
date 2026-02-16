@@ -1,0 +1,1 @@
+{"flutter":{"platforms":{"android":{"default":{"projectId":"ai-wds","appId":"1:642268490620:android:2dfbdd49a29d2b525192f9","fileOutput":"android/app/google-services.json"}},"dart":{"lib/firebase_options.dart":{"projectId":"ai-wds","configurations":{"android":"1:642268490620:android:2dfbdd49a29d2b525192f9","ios":"1:642268490620:ios:cf97e6ca50ede55b5192f9"}}}}}}
